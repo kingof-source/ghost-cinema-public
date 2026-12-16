@@ -12,3 +12,841 @@
 .mobile-brand{display:none}
 @media(max-width:1150px){.movie-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hero-art{right:2%;opacity:.65}}
 @media(max-width:850px){.sidebar{width:190px}.hero{padding:30px}.hero-art{right:-60px;opacity:.35}.movie-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* GHOST CINEMA - Streaming Providers */
+.providers-section {
+  position: relative;
+  z-index: 2;
+  margin-top: 28px;
+  max-width: 650px;
+  padding-top: 20px;
+  border-top: 1px solid #304258;
+}
+.providers-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.providers-heading h2 {
+  font: 600 21px 'Space Grotesk';
+  margin: 7px 0 0;
+}
+.region-tag {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #8ec5ff;
+  background: #1b3048;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+.providers-section {
+  margin-top: 28px;
+  padding: 22px;
+  background: linear-gradient(145deg, #142338, #0e1929);
+  border: 1px solid #2a405a;
+  border-radius: 14px;
+}
+
+.providers-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.providers-heading h2 {
+  margin-top: 6px;
+  color: #f0f6ff;
+  font-size: 20px;
+}
+
+.region-tag {
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #1b3048;
+  color: #8ec5ff;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.provider-group { margin: 20px 0; }
+
+.provider-group h3 {
+  color: #a9bad0;
+  font-size: 11px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.provider-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.provider-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #182b40;
+  border: 1px solid #344f6c;
+  border-radius: 10px;
+  font-size: 12px;
+  color: #e3efff;
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.provider-item:hover {
+  transform: translateY(-2px);
+  border-color: #8ec5ff;
+  background: #203b58;
+}
+
+.provider-item img {
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  object-fit: cover;
+}
+
+.provider-message {
+  color: #a9bad0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.provider-error { color: #ffbd9e; }
+
+.justwatch-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 12px 18px;
+  border-radius: 9px;
+  background: #e8f2ff;
+  color: #10243a;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.justwatch-link:hover {
+  background: #b9dcff;
+  transform: translateY(-2px);
+}
+
+.justwatch-credit {
+  color: #75869c;
+  font-size: 9px;
+  margin-top: 13px;
+}
+.provider-group h3 {
+  color: #9eb0c7;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+.provider-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.provider-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 11px;
+  background: #18283a;
+  border: 1px solid #304760;
+  border-radius: 8px;
+  font-size: 11px;
+  color: #e3efff;
+}
+.provider-item img {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+}
+.provider-message {
+  color: #a9bad0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.provider-error { color: #ffbd9e; }
+.justwatch-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #8ec5ff;
+  font-size: 11px;
+  text-decoration: none;
+}
+.justwatch-link:hover { text-decoration: underline; }
+.justwatch-credit {
+  color: #75869c;
+  font-size: 9px;
+  margin-top: 12px;
+}
+/* GHOST CINEMA - Discovery Filters */
+.discovery-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.media-tabs {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.media-tabs button {
+  background: #111d2c;
+  border: 1px solid #263b52;
+  color: #9eb0c7;
+  padding: 9px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 11px;
+  transition: .2s;
+}
+
+.media-tabs button:hover,
+.media-tabs button.filter-active {
+  background: #1b3551;
+  border-color: #66aaff;
+  color: #eaf4ff;
+}
+
+.filter-selects {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.filter-selects select {
+  background: #111d2c;
+  border: 1px solid #304760;
+  color: #dceaff;
+  padding: 9px 12px;
+  border-radius: 7px;
+  outline: none;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.filter-selects select:focus {
+  border-color: #66aaff;
+}
+
+@media (max-width: 700px) {
+  .discovery-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .filter-selects select {
+    flex: 1;
+    min-width: 0;
+  }
+}
+/* GHOST CINEMA - Personal Watchlist */
+.watchlist-action-row {
+  margin: 20px 0;
+}
+
+.watchlist-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border: 1px solid #4a83b8;
+  border-radius: 8px;
+  background: #18334f;
+  color: #e8f3ff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.watchlist-action:hover {
+  background: #24496e;
+  border-color: #8ec5ff;
+}
+
+.watchlist-action.saved {
+  background: #203d38;
+  border-color: #4e9b82;
+  color: #b9f2dc;
+}
+
+.watchlist-action.saved:hover {
+  background: #49302e;
+  border-color: #d18b7c;
+  color: #ffe0d8;
+}
+/* GHOST CINEMA - Local video library */
+.library-view {
+  padding: 38px 4%;
+  min-height: calc(100vh - 90px);
+}
+
+.library-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.library-heading h1 {
+  font-size: 34px;
+  margin: 12px 0 8px;
+}
+
+.library-heading p {
+  color: #91a5bd;
+  font-size: 13px;
+}
+
+.library-folder-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px;
+  margin-bottom: 28px;
+  background: #101a28;
+  border: 1px solid #263b52;
+  border-radius: 10px;
+}
+
+.library-folder-bar p {
+  color: #b9cbe0;
+  font-size: 12px;
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
+
+.library-scan-btn {
+  background: #18334f;
+  border: 1px solid #4a83b8;
+  color: #e8f3ff;
+  padding: 10px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.library-scan-btn:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.local-video-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.local-video-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #101a28;
+  border: 1px solid #23364c;
+  border-radius: 9px;
+}
+
+.local-video-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  background: #1a3552;
+  color: #83bfff;
+  border-radius: 8px;
+}
+
+.local-video-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  flex: 1;
+}
+
+.local-video-info strong {
+  color: #e8f2ff;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.local-video-info span,
+.local-video-size {
+  color: #8298b2;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .library-view {
+    padding: 25px 4%;
+  }
+
+  .library-heading h1 {
+    font-size: 27px;
+  }
+}
+
+/* GHOST CINEMA - Local video player */
+.local-player-panel {
+  margin: 25px 0 35px;
+  padding: 20px;
+  background: #101a28;
+  border: 1px solid #2b4560;
+  border-radius: 12px;
+}
+
+.local-player-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.local-player-heading h2 {
+  margin-top: 8px;
+  font-size: 20px;
+  color: #edf5ff;
+}
+
+.ghost-video-player {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  background: #000;
+  border-radius: 8px;
+}
+
+.player-help {
+  margin-top: 12px;
+  color: #8298b2;
+  font-size: 12px;
+}
+
+.play-local-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border: 1px solid #3984c9;
+  border-radius: 7px;
+  background: #174675;
+  color: #fff;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.play-local-btn:hover {
+  background: #2265a0;
+}
+
+@media (max-width: 600px) {
+  .local-video-item {
+    flex-wrap: wrap;
+  }
+
+  .local-player-heading {
+    align-items: flex-start;
+  }
+}
+
+/* Resume Watching */
+.resume-section {
+  margin: 28px 0 36px;
+}
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.resume-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px;
+  background: #101d30;
+  border: 1px solid #243751;
+  border-radius: 10px;
+}
+
+.resume-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.resume-card-info strong {
+  color: #edf5ff;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.resume-card-info span,
+.resume-card-info small {
+  color: #8298b2;
+  font-size: 12px;
+}
+
+.resume-progress-track {
+  width: 100%;
+  height: 5px;
+  overflow: hidden;
+  background: #26364c;
+  border-radius: 10px;
+}
+
+.resume-progress-fill {
+  height: 100%;
+  background: #3984c9;
+  border-radius: 10px;
+}
+
+.resume-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.resume-remove-btn {
+  padding: 9px 12px;
+  color: #a9bad0;
+  background: transparent;
+  border: 1px solid #34465e;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.resume-remove-btn:hover {
+  color: #fff;
+  border-color: #8298b2;
+}
+
+/* GHOST CINEMA DOWNLOAD MANAGER */
+.downloads-view {
+  padding: 38px 42px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.downloads-total {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #77baff;
+  padding: 15px 19px;
+  border: 1px solid #293d56;
+  border-radius: 10px;
+  background: #111e2d;
+}
+
+.downloads-total strong {
+  font-size: 22px;
+  color: #edf5ff;
+}
+
+.downloads-total span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #8194aa;
+}
+
+.download-form {
+  margin: 30px 0 38px;
+  padding: 22px;
+  border: 1px solid #29394e;
+  border-radius: 12px;
+  background: #101b29;
+}
+
+.download-form label {
+  display: block;
+  margin-bottom: 11px;
+  color: #8da4bf;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.download-input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.download-input-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 15px;
+  color: #edf5ff;
+  background: #091321;
+  border: 1px solid #30435c;
+  border-radius: 8px;
+  outline: none;
+}
+
+.download-input-row input:focus {
+  border-color: #58a9ed;
+}
+
+.download-form > p {
+  margin: 12px 0 0;
+  color: #8295aa;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.downloads-list-heading {
+  margin-top: 25px;
+}
+
+.downloads-list {
+  display: grid;
+  gap: 13px;
+}
+
+.download-card {
+  padding: 18px 20px;
+  border: 1px solid #29394e;
+  border-radius: 10px;
+  background: #101b29;
+}
+
+.download-card-top,
+.download-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.download-file-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  color: #79b9f3;
+  background: #1b3048;
+  border-radius: 9px;
+}
+
+.download-file-info {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 5px;
+}
+
+.download-file-info strong {
+  color: #e6effa;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.download-file-info span,
+.download-card-bottom > span {
+  color: #8397ad;
+  font-size: 11px;
+}
+
+.download-percent {
+  color: #83bdf1;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.download-progress-track {
+  height: 6px;
+  margin: 17px 0 13px;
+  overflow: hidden;
+  background: #27374b;
+  border-radius: 10px;
+}
+
+.download-progress-fill {
+  height: 100%;
+  background: #398bd0;
+  border-radius: 10px;
+  transition: width .25s ease;
+}
+
+.download-progress-fill.complete {
+  background: #4eae87;
+}
+
+.download-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.download-actions button {
+  padding: 7px 11px;
+  color: #c0d4e9;
+  background: #1b2b3e;
+  border: 1px solid #354c67;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.download-actions button:hover {
+  border-color: #6e9fce;
+  color: white;
+}
+
+.download-actions .download-cancel {
+  color: #e5a0a0;
+}
+
+.download-finished,
+.download-stopped {
+  margin: 12px 0 0;
+  font-size: 11px;
+  color: #7fc6a4;
+}
+
+.download-stopped {
+  color: #d9a0a0;
+}
+
+@media (max-width: 700px) {
+  .downloads-view {
+    padding: 25px 16px 45px;
+  }
+
+  .download-input-row {
+    flex-direction: column;
+  }
+
+  .download-input-row .primary-btn {
+    justify-content: center;
+  }
+
+  .download-card {
+    padding: 14px;
+  }
+
+  .download-card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+.provider-item {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.provider-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.provider-name small {
+  color: #8ec5ff;
+  font-size: 9px;
+  font-weight: 500;
+}
+/* GHOST CINEMA - Authorized direct online video player */
+.online-player-panel {
+  margin: 20px 0 30px;
+  padding: 20px;
+  background: #101a28;
+  border: 1px solid #2b4560;
+  border-radius: 12px;
+}
+
+.online-player-heading h2 {
+  margin: 8px 0;
+  color: #edf5ff;
+  font-size: 20px;
+}
+
+.online-player-heading p {
+  color: #8298b2;
+  font-size: 13px;
+}
+
+.online-player-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.online-player-controls input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  color: #edf5ff;
+  background: #09111d;
+  border: 1px solid #2b4560;
+  border-radius: 8px;
+  outline: none;
+}
+
+.online-player-controls input:focus {
+  border-color: #5798e8;
+}
+
+.online-player-error {
+  margin-top: 12px;
+  color: #ff9292;
+  font-size: 13px;
+}
+
+.online-video-stage {
+  margin-top: 18px;
+}
+
+.online-video-stage .library-scan-btn {
+  margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+  .online-player-controls {
+    flex-direction: column;
+  }
+}
+.cinema-player{margin-top:18px;padding:14px;background:#05080e;border:1px solid #263b54;border-radius:14px;color:#eaf2ff}.cinema-player-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.cinema-player-top button,.cinema-controls button{background:#14263a;color:#eef6ff;border:1px solid #35516e;border-radius:7px;padding:8px 12px;cursor:pointer}.cinema-player video{display:block;width:100%;max-height:70vh;background:#000;border-radius:8px}.cinema-controls{display:flex;align-items:center;gap:10px;padding:12px 0 6px}.cinema-controls>input[type=range]{flex:1;min-width:40px}.cinema-controls label{display:flex;align-items:center;gap:4px}.cinema-controls label input{width:72px}.cinema-controls select{background:#101a28;color:#fff;border:1px solid #35516e;padding:7px;border-radius:6px}.cinema-player small{color:#8298b2}.playability-note{color:#94a9c0;font-size:12px;padding-left:10px}@media(max-width:700px){.cinema-controls{flex-wrap:wrap}.cinema-controls>input[type=range]{order:3;flex-basis:100%}}
+.social-links{margin:0 3px 14px;padding:0 8px}.social-links>span{display:block;font-size:9px;letter-spacing:1.5px;font-weight:700;color:#728199;margin-bottom:8px}.social-links>div{display:flex;flex-wrap:wrap;gap:6px}.social-links a{font-size:10px;color:#9ab1ca;text-decoration:none;border:1px solid #25374d;border-radius:999px;padding:5px 8px;transition:background .18s,border-color .18s,color .18s}.social-links a:hover{background:#17263a;border-color:#5798e8;color:#eaf4ff}
+/* Fixed app navigation and clearer controls */
+.app-shell{height:100vh;min-height:0;overflow:hidden}
+.sidebar{position:fixed;inset:0 auto 0 0;height:100vh;min-height:0;overflow-y:auto;overscroll-behavior:contain;z-index:20;scrollbar-width:thin;scrollbar-color:#30445d #0b1019}
+.main-area{margin-left:238px;width:calc(100% - 238px);height:100vh;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#30445d #090c13}
+.nav-item{min-height:52px;height:auto;padding:12px 14px;font-size:14px;font-weight:600;color:#b1bfd2;border:1px solid transparent}
+.nav-item:hover,.nav-item.active{background:#1a2c43;color:#d5eaff;border-color:#2a4564}
+.social-links{margin:0 3px 14px;padding:0 8px}.social-links>span{display:block;font-size:10px;letter-spacing:1.5px;font-weight:700;color:#a8b8cd;margin-bottom:10px}.social-links>div{display:flex;flex-direction:column;gap:7px}.social-links a{display:flex;align-items:center;min-height:38px;padding:8px 12px;font-size:12px;font-weight:600;color:#c4d6eb;text-decoration:none;border:1px solid #354b66;border-radius:8px;background:#111c2b;transition:background .18s,border-color .18s,color .18s}.social-links a:hover{background:#203752;border-color:#5798e8;color:#fff}
+@media(max-width:850px){.sidebar{width:190px}.main-area{margin-left:190px;width:calc(100% - 190px)}}

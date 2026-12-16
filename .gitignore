@@ -1,6 +1,29 @@
+# Dependencies and generated output
 node_modules/
 dist/
 release/
+coverage/
+.vite/
+
+# Local credentials and machine settings
 .env
+.env.*
+!.env.example
+
+# Logs and operating-system files
 *.log
 .DS_Store
+Thumbs.db
+
+# Local backups, scratch work, and temporary checks
+backup*/
+work/
+*.backup*
+*.bak
+*.before-*
+write-test.txt
+
+# Local-only development launchers
+GHOST CINEMA SILENT.vbs
+LAUNCH GHOST CINEMA.bat
+start-ghost-cinema.ps1

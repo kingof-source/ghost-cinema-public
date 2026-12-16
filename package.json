@@ -1,13 +1,17 @@
 {
   "name": "ghost-cinema",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "GHOST CINEMA desktop movie discovery app",
+  "author": "GHOST CINEMA",
+  "description": "GHOST CINEMA Windows movie discovery and media library",
   "main": "electron/main.cjs",
   "scripts": {
     "dev": "concurrently -k \"vite --host 127.0.0.1\" \"wait-on http://127.0.0.1:5173 && electron .\"",
     "build": "vite build",
-    "dist:win": "npm run build && electron-builder --win nsis"
+    "dist": "npm run build && electron-builder --win nsis --x64",
+    "dist:portable": "npm run build && electron-builder --win portable --x64",
+    "dist:all": "npm run build && electron-builder --win nsis portable --x64",
+    "dist:win": "npm run dist"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
@@ -26,14 +30,21 @@
   "build": {
     "appId": "com.ghostgaming.ghostcinema",
     "productName": "GHOST CINEMA",
-    "directories": { "output": "release" },
-    "files": ["dist/**/*", "electron/**/*", "package.json", "node_modules/**/*"],
-    "win": { "target": ["nsis"] },
+    "executableName": "GHOST CINEMA",
+    "directories": { "output": "release", "buildResources": "build" },
+    "files": ["dist/**/*", "electron/**/*", "package.json", "!**/*.map", "!**/*.backup*", "!**/*.bak", "!**/.env*"],
+    "asar": true,
+    "electronDist": "node_modules/electron/dist",
+    "win": { "icon": "build/icon.ico", "target": ["nsis"], "signAndEditExecutable": false },
     "nsis": {
+      "artifactName": "GHOST-CINEMA-Setup.exe",
       "oneClick": false,
+      "perMachine": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "createStartMenuShortcut": true
-    }
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true
+    },
+    "portable": { "artifactName": "GHOST-CINEMA-Portable.exe" }
   }
 }
